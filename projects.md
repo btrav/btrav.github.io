@@ -8,6 +8,8 @@ permalink: /projects
 
 Apps and tools I've built.
 
+[DrawPopMap](https://benjamintravis.com/drawpopmap/) — A map that shows how many people live in any area you draw, using 2020 Census data (Colorado only, for now)
+
 [Reravel](https://chromewebstore.google.com/detail/reravel/njegbaolobokifbbefddegbmljgeoann) — A Chrome extension that uses visual and behavioral friction to make distracting websites boring
 
 [Claude Mini HUD](https://github.com/btrav/claude-mini-hud) — A minimal status HUD for Claude Code showing context window usage, rate limits, lines changed, and more
