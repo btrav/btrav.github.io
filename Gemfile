@@ -8,7 +8,7 @@ source "https://rubygems.org"
 #
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
-gem "jekyll", "~> 3.8.5"
+gem "jekyll", "~> 3.10.0"
 
 # This is the default theme for new Jekyll sites. You may change this to anything you like.
 gem "minima", "~> 2.0"
@@ -36,3 +36,6 @@ gem 'jekyll-redirect-from'
 
 gem "webrick", "~> 1.7"
 gem "rexml"
+
+# Lets kramdown 2 read GitHub-style Markdown
+gem "kramdown-parser-gfm"
