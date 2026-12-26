@@ -8,7 +8,7 @@ permalink: /projects
 
 Apps and tools I've built.
 
-[DrawPopMap](https://benjamintravis.com/drawpopmap/) — A map that shows how many people live in any part of the US you draw around, using 2020 Census data
+[DrawPopMap](https://benjamintravis.com/drawpopmap/) — A map that shows how many people live in any area you draw, using 2020 Census data in the US and estimates elsewhere
 
 [Reravel](https://chromewebstore.google.com/detail/reravel/njegbaolobokifbbefddegbmljgeoann) — A Chrome extension that uses visual and behavioral friction to make distracting websites boring
 
