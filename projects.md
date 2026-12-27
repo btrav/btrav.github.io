@@ -8,6 +8,8 @@ permalink: /projects
 
 Apps and tools I've built.
 
+[Vexillographer](https://benjamintravis.com/vexillographer/) — A flag maker that shows which real flags your design resembles, with 39 layouts, a waving preview, and the heraldry behind each choice
+
 [DrawPopMap](https://benjamintravis.com/drawpopmap/) — A map that shows how many people live in any area you draw, using 2020 Census data in the US and estimates elsewhere
 
 [Reravel](https://chromewebstore.google.com/detail/reravel/njegbaolobokifbbefddegbmljgeoann) — A Chrome extension that uses visual and behavioral friction to make distracting websites boring
