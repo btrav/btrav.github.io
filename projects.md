@@ -8,6 +8,8 @@ permalink: /projects
 
 Apps and tools I've built.
 
+[Fife & Powder](https://benjamintravis.com/fife-and-powder/) — A one-thumb mobile game about the American Revolution, where you gather an army and fight short battles from Williamsburg to Yorktown
+
 [Vexillographer](https://benjamintravis.com/vexillographer/) — A flag maker that shows which real flags your design resembles, with 39 layouts, a waving preview, and the heraldry behind each choice
 
 [DrawPopMap](https://benjamintravis.com/drawpopmap/) — A map that shows how many people live in any area you draw, using 2020 Census data in the US and estimates elsewhere
